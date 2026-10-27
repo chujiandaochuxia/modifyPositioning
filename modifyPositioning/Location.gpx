@@ -6,7 +6,9 @@
      waypoint, Xcode will simulate that specific location. If you provide multiple waypoints,
      Xcode will simulate a route visiting each waypoint.
      -->
-    <wpt lat="31.167103637855593" lon="121.3849957673268">
+<!--    121.190709,31.277525-->
+<!--<wpt lat="31.277664" lon="121.190487">-->
+    <wpt lat="31.279793" lon="121.193815">
         <name>Cupertino</name>
         
         <!--

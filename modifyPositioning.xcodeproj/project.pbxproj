@@ -138,6 +138,7 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = B85C64912187FBAA000CBEB2 /* Build configuration list for PBXNativeTarget "modifyPositioning" */;
 			buildPhases = (
+				D1A7C0DE1A2B3C4D5E6F0001 /* Randomize Location (area) */,
 				B85C64652187FBA6000CBEB2 /* Sources */,
 				B85C64662187FBA6000CBEB2 /* Frameworks */,
 				B85C64672187FBA6000CBEB2 /* Resources */,
@@ -257,6 +258,28 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		D1A7C0DE1A2B3C4D5E6F0001 /* Randomize Location (area) */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Randomize Location (area)";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${SRCROOT}/randomize_location_area.sh\" \"${SRCROOT}/modifyPositioning/Location.gpx\"\n";
+		};
+/* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		B85C64652187FBA6000CBEB2 /* Sources */ = {
@@ -441,7 +464,8 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_TEAM = 968Q63C2Z7;
+				DEVELOPMENT_TEAM = DAM47E27G9;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				INFOPLIST_FILE = modifyPositioning/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -459,7 +483,8 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_TEAM = 968Q63C2Z7;
+				DEVELOPMENT_TEAM = DAM47E27G9;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				INFOPLIST_FILE = modifyPositioning/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
